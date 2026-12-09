@@ -5,7 +5,7 @@
 - Objectiu del joc: cada nit s'amaga un enigma; si el resols, guanyes una peça per construir el teu refugi i, després, el teu poblat. Com més històries acabis, més gran serà. Cada història dura 12 nits.
 - S'adapta al nivell de cada infant per habilitats (rellotge, càlcul, fraccions, geometria...).
 - Quan s'equivoca, detecta quin error ha fet i li explica com es fa; si l'error es repeteix, un mussol li ensenya un truc amb dibuixos.
-- Panell per a adults amb PIN: progrés per habilitats, errors treballats, límit de temps diari, fins a 4 germans.
+- Panell per a adults amb PIN: progrés per habilitats, errors treballats, evolució setmanal, límit de temps diari, fins a 6 germans.
 - Privacitat: no hi ha comptes ni analítica dins el joc; les dades es guarden al dispositiu.
 - Sense comptes ni correu electrònic; sense límits imposats (el límit de temps el decideixen els pares).
 - Model: descàrrega gratuïta amb una història completa gratis per sempre («El bosc encantat»); Premium opcional (subscripció mensual o anual, o pagament únic) per a les altres 9 històries; sense prova gratuïta.
@@ -28,5 +28,8 @@
   - [Problemes de mates](https://nitsdemisteri.cat/guies/problemes-de-mates-primaria/): per què no entén els enunciats i estratègies per resoldre'ls
   - [Geometria](https://nitsdemisteri.cat/guies/geometria-primaria/): figures, perímetre, àrea i simetria a primària
 - [Política de privacitat](https://nitsdemisteri.cat/privacitat/)
+- [Termes i condicions](https://nitsdemisteri.cat/termes/)
+
+Versió en castellà: [nochesdemisterio.com](https://nochesdemisterio.com/)
 
 Contacte: nitsdemisteri.joc@gmail.com
