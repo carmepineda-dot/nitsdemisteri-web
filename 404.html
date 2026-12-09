@@ -8,14 +8,49 @@
 <meta name="theme-color" content="#0d1526">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="stylesheet" href="/site.css?v=202611271930">
-<script src="/consent.js?v=202611271900" defer></script>
+<style>
+.lost{text-align:center;padding:60px 20px 40px;max-width:480px;margin:0 auto}
+.owl-scene{position:relative;width:200px;height:200px;margin:0 auto 24px}
+.owl-body{font-size:120px;line-height:1;animation:float 3s ease-in-out infinite}
+.stars{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+.star{position:absolute;width:4px;height:4px;background:#fbbf24;border-radius:50%;animation:twinkle 2s ease-in-out infinite}
+.star:nth-child(1){top:10%;left:15%;animation-delay:0s}
+.star:nth-child(2){top:5%;left:75%;animation-delay:0.7s}
+.star:nth-child(3){top:30%;left:90%;animation-delay:1.2s}
+.star:nth-child(4){top:60%;left:5%;animation-delay:0.4s}
+.star:nth-child(5){top:15%;left:50%;animation-delay:1.5s}
+.star:nth-child(6){top:70%;left:80%;animation-delay:0.9s}
+.lost h1{font-size:1.6em;color:#fbbf24;margin:0 0 8px}
+.lost .code{font-size:4em;font-weight:800;color:#374151;margin:0 0 12px;letter-spacing:4px}
+.lost p{color:#94a3b8;margin:4px 0;font-size:1.05em}
+.lost .msg{color:#cbd5e1;font-size:1.1em;margin:16px 0 24px;font-style:italic}
+.lost a.btn{display:inline-block;background:#fbbf24;color:#0d1526;padding:12px 28px;border-radius:12px;text-decoration:none;font-weight:700;font-size:1.05em;margin:8px 6px;transition:transform .15s}
+.lost a.btn:hover{transform:scale(1.05)}
+.lost .links{margin-top:12px}
+.lost .links a{color:#fbbf24;margin:0 10px;text-decoration:underline}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes twinkle{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+</style>
 </head>
 <body>
-<main class="doc" style="text-align:center;padding-top:80px">
-<img src="/img/icona-192.png" alt="" width="120" height="120" style="margin:0 auto 24px;border-radius:28px">
-<h1>Aquesta pàgina s'ha perdut al bosc</h1>
-<p>No hem trobat el que buscaves.</p>
-<p><a href="/">Torna a l'inici</a></p>
+<main class="lost">
+<div class="owl-scene">
+<div class="stars">
+<div class="star"></div><div class="star"></div><div class="star"></div>
+<div class="star"></div><div class="star"></div><div class="star"></div>
+</div>
+<div class="owl-body">🦉</div>
+</div>
+<div class="code">404</div>
+<h1>El mussol no troba aquesta pàgina!</h1>
+<p class="msg">«He buscat per tot el bosc encantat, la cova dels cristalls i fins i tot el barri pirata... però aquesta pàgina no hi és!»</p>
+<p>Potser l'adreça és incorrecta o la pàgina s'ha mogut.</p>
+<a class="btn" href="/">🏠 Torna a l'inici</a>
+<a class="btn" href="/guies/">📚 Les guies</a>
+<div class="links">
+<a href="/reptes/">Els reptes</a>
+<a href="/preguntes/">Preguntes</a>
+</div>
 </main>
 </body>
 </html>
