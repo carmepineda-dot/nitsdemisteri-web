@@ -9,7 +9,8 @@
 - Privacitat: no hi ha comptes ni analítica dins el joc; les dades es guarden al dispositiu.
 - Sense comptes ni correu electrònic; sense límits imposats (el límit de temps el decideixen els pares).
 - Model: descàrrega gratuïta amb una història completa gratis per sempre («El bosc encantat»); Premium opcional (subscripció mensual o anual, o pagament únic) per a les altres 9 històries; sense prova gratuïta.
-- Estat (novembre 2026): en proves amb famílies; es publicarà a Google Play. Versions en castellà i per a iPhone/iPad previstes més endavant.
+- Estat (desembre 2026): disponible a Google Play per a Android: https://play.google.com/store/apps/details?id=com.nitsdemisteri.app&hl=ca
+- Versió en castellà: Noches de Misterio, https://nochesdemisterio.com/. Versió per a iPhone/iPad prevista més endavant.
 
 ## Pàgines
 
