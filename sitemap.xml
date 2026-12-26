@@ -127,5 +127,29 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/termes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/condiciones/"/>
   </url>
+  <url>
+    <loc>https://nitsdemisteri.cat/guies/jocs-de-mates-en-catala/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/jocs-de-mates-en-catala/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/juegos-mates-sin-anuncios/"/>
+  </url>
+  <url>
+    <loc>https://nitsdemisteri.cat/guies/apps-mates-catala/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/apps-mates-catala/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/app-mates-explica-errores/"/>
+  </url>
+  <url>
+    <loc>https://nitsdemisteri.cat/guies/el-meu-fill-no-enten-les-mates/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/el-meu-fill-no-enten-les-mates/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/mi-hijo-no-entiende-las-mates/"/>
+  </url>
+  <url>
+    <loc>https://nitsdemisteri.cat/guies/joc-mates-adaptatiu/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/joc-mates-adaptatiu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/juego-mates-adaptativo/"/>
+  </url>
   <url><loc>https://nitsdemisteri.cat/galetes/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
